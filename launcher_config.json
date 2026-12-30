@@ -1,0 +1,43 @@
+{
+  "project_name": "Just Mobile",
+  "logo_url": "https://xvest3.ru",
+  "background_url": "",
+  "urls": {
+    "cdn": "https://xvest3.ru",
+    "donate": "https://",
+    "forum": "https://",
+    "support": "https://",
+    "telegram": "https://",
+    "vk": "https://",
+    "discord": "https://",
+    "privacy": "https://"
+  },
+  "servers": [
+    {
+      "name": "JUST MOBILE | 01",
+      "ip": "46.37.123.145",
+      "port": 4258,
+      "x2": false,
+      "online": 1,
+      "maxonline": 1000
+    }
+  ],
+  "news": [
+    {
+      "title": "Добро пожаловать!",
+      "image": "",
+      "text": "Добро пожаловать на сервер!",
+      "date": "2026-12-30"
+    }
+  ],
+  "cache": {
+    "enabled": false,
+    "api_url": "",
+    "files_url": ""
+  },
+  "version": {
+    "code": 61422272,
+    "name": "1.0.0",
+    "apk_url": ""
+  }
+}
